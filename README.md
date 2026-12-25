@@ -7,7 +7,7 @@
 <div align="center">
 
   <h2>Hello World! 👋</h2>
-  <p><b><em>🎓 Computer Systems Engineering student (2nd Year)</em></b></p>
+  <p><b><em>🎓 Computer Systems Engineering student (3rd Year)</em></b></p>
   <br>
   <img src="imm.jpg" width="600" alt="My Image">
 
